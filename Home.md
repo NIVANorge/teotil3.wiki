@@ -12,7 +12,7 @@ This repository contains code, data and documentation for the new version of TEO
 
 ## Development during 2022
 
-The list of TEOTIL development tasks agreed for 2022 is [here](https://github.com/NIVANorge/teotil3/blob/main/admin/task_overview_2022.pdf).
+The list of TEOTIL development tasks agreed for 2022 is [here](https://github.com/NIVANorge/teotil3/wiki/Development-tasks-2022) (also available as a PDF [here](https://github.com/NIVANorge/teotil3/blob/main/admin/task_overview_2022.pdf)).
 
 ## Collaborative working
 
